@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:40:14.381664+00:00",
+  "generated_at": "2026-12-01T10:49:07.572606+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
@@ -193,11 +193,11 @@
           "period_forecasts": [
             {
               "period": "mañana",
-              "precipitation_description": null,
-              "probability_of_precipitation": "10 a 40 %",
-              "sky_condition": "cubierto",
+              "precipitation_description": "lluvias",
+              "probability_of_precipitation": "70 a 100 %",
+              "sky_condition": null,
               "temperature": 24,
-              "weather_icon_code": "Cubierto_dia",
+              "weather_icon_code": "Lluvia_dia",
               "wind_direction": "noreste",
               "wind_intensity": "leves",
               "wind_gusts": null
