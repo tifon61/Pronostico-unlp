@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T11:32:24.645163+00:00",
+  "generated_at": "2026-12-05T11:48:24.650656+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
       "forecast_date": "2026-12-05",
       "emission_time": "08:12:00",
       "publicado_por": "Lorenzo",
-      "es_correccion": false,
+      "es_correccion": true,
       "daily_forecasts": [
         {
           "date": "2026-12-05",
           "day_name": "sábado",
           "temp_min": 17,
           "temp_max": 30,
-          "temp_min_suburban": 15,
-          "temp_max_suburban": 27,
+          "temp_min_suburban": 16,
+          "temp_max_suburban": 29,
           "custom_description": null,
           "period_forecasts": [
             {
