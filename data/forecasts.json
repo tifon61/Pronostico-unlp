@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T12:13:02.542097+00:00",
+  "generated_at": "2026-12-07T14:00:38.520333+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
       "forecast_date": "2026-12-07",
-      "emission_time": "08:40:00",
+      "emission_time": "10:57:00",
       "publicado_por": "Renata",
-      "es_correccion": false,
+      "es_correccion": true,
       "daily_forecasts": [
         {
           "date": "2026-12-07",
@@ -130,7 +130,7 @@
             {
               "period": "tarde",
               "precipitation_description": "lluvias y tormentas aisladas",
-              "probability_of_precipitation": null,
+              "probability_of_precipitation": "10 a 40 %",
               "sky_condition": null,
               "temperature": null,
               "weather_icon_code": "Lluvias_tormentas_noche_viento",
