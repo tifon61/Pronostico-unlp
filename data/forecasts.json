@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:46:26.791098+00:00",
+  "generated_at": "2026-12-11T10:50:38.330942+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
@@ -180,7 +180,7 @@
       "forecast_date": "2026-12-11",
       "emission_time": "07:35:00",
       "publicado_por": "Renata",
-      "es_correccion": false,
+      "es_correccion": true,
       "daily_forecasts": [
         {
           "date": "2026-12-11",
@@ -249,7 +249,7 @@
             {
               "period": "mañana",
               "precipitation_description": null,
-              "probability_of_precipitation": "0 a 10 %",
+              "probability_of_precipitation": null,
               "sky_condition": "parcialmente nublado",
               "temperature": 22,
               "weather_icon_code": "Parcialmente_nublado_dia",
@@ -260,7 +260,7 @@
             {
               "period": "tarde",
               "precipitation_description": "nublado con lluvia intermitente",
-              "probability_of_precipitation": null,
+              "probability_of_precipitation": "10 a 40 %",
               "sky_condition": null,
               "temperature": 28,
               "weather_icon_code": "Nublado_lluvia_intermitente_dia",
@@ -337,7 +337,7 @@
             {
               "period": "tarde",
               "precipitation_description": "nublado con lluvia intermitente",
-              "probability_of_precipitation": null,
+              "probability_of_precipitation": "10 a 40 %",
               "sky_condition": null,
               "temperature": null,
               "weather_icon_code": "Nublado_lluvia_intermitente_noche_viento",
