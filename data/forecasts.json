@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-11T08:14:54.637017+00:00",
+  "generated_at": "2026-12-11T10:24:27.782402+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
-      "forecast_date": "2026-12-10",
-      "emission_time": "08:39:00",
-      "publicado_por": "Romi",
+      "forecast_date": "2026-12-11",
+      "emission_time": "07:20:00",
+      "publicado_por": "Victoria",
       "es_correccion": false,
       "daily_forecasts": [
         {
-          "date": "2026-12-10",
-          "day_name": "jueves",
-          "temp_min": 16,
-          "temp_max": 27,
+          "date": "2026-12-11",
+          "day_name": "viernes",
+          "temp_min": 18,
+          "temp_max": 26,
           "temp_min_suburban": 16,
-          "temp_max_suburban": 26,
+          "temp_max_suburban": 24,
           "custom_description": null,
           "period_forecasts": [
             {
@@ -23,61 +23,6 @@
               "probability_of_precipitation": null,
               "sky_condition": "parcialmente nublado",
               "temperature": 20,
-              "weather_icon_code": "Parcialmente_nublado_dia_viento",
-              "wind_direction": "sudoeste",
-              "wind_intensity": "regulares",
-              "wind_gusts": "60"
-            },
-            {
-              "period": "tarde",
-              "precipitation_description": null,
-              "probability_of_precipitation": null,
-              "sky_condition": "algo nublado",
-              "temperature": 27,
-              "weather_icon_code": "Algo_nublado_dia_viento",
-              "wind_direction": "sudoeste",
-              "wind_intensity": "moderados",
-              "wind_gusts": "45"
-            },
-            {
-              "period": "noche",
-              "precipitation_description": null,
-              "probability_of_precipitation": null,
-              "sky_condition": "algo nublado",
-              "temperature": 21,
-              "weather_icon_code": "Algo_nublado_noche",
-              "wind_direction": "sur",
-              "wind_intensity": "leves",
-              "wind_gusts": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "viernes",
-          "temp_min": 18,
-          "temp_max": 25,
-          "temp_min_suburban": 17,
-          "temp_max_suburban": 24,
-          "custom_description": null,
-          "period_forecasts": [
-            {
-              "period": "madrugada",
-              "precipitation_description": null,
-              "probability_of_precipitation": null,
-              "sky_condition": "parcialmente nublado",
-              "temperature": 18,
-              "weather_icon_code": "Parcialmente_nublado_noche",
-              "wind_direction": "sudeste",
-              "wind_intensity": "leves",
-              "wind_gusts": null
-            },
-            {
-              "period": "mañana",
-              "precipitation_description": null,
-              "probability_of_precipitation": null,
-              "sky_condition": "parcialmente nublado",
-              "temperature": 21,
               "weather_icon_code": "Parcialmente_nublado_dia",
               "wind_direction": "este",
               "wind_intensity": "leves",
@@ -87,9 +32,9 @@
               "period": "tarde",
               "precipitation_description": null,
               "probability_of_precipitation": null,
-              "sky_condition": "parcialmente nublado",
-              "temperature": 25,
-              "weather_icon_code": "Parcialmente_nublado_dia",
+              "sky_condition": "cubierto",
+              "temperature": 26,
+              "weather_icon_code": "Cubierto_dia",
               "wind_direction": "noreste",
               "wind_intensity": "leves",
               "wind_gusts": null
@@ -99,9 +44,9 @@
               "precipitation_description": null,
               "probability_of_precipitation": null,
               "sky_condition": "parcialmente nublado",
-              "temperature": 21,
+              "temperature": 19,
               "weather_icon_code": "Parcialmente_nublado_noche",
-              "wind_direction": "sudeste",
+              "wind_direction": "este",
               "wind_intensity": "leves",
               "wind_gusts": null
             }
@@ -110,22 +55,77 @@
         {
           "date": "2026-12-12",
           "day_name": "sábado",
-          "temp_min": 21,
-          "temp_max": 28,
-          "temp_min_suburban": 20,
-          "temp_max_suburban": 27,
-          "custom_description": "Cielo parcialmente a algo nublado",
+          "temp_min": 19,
+          "temp_max": 29,
+          "temp_min_suburban": 17,
+          "temp_max_suburban": 28,
+          "custom_description": null,
           "period_forecasts": [
+            {
+              "period": "madrugada",
+              "precipitation_description": null,
+              "probability_of_precipitation": null,
+              "sky_condition": "parcialmente nublado",
+              "temperature": 19,
+              "weather_icon_code": "Parcialmente_nublado_noche",
+              "wind_direction": "este",
+              "wind_intensity": "leves",
+              "wind_gusts": null
+            },
             {
               "period": "mañana",
               "precipitation_description": null,
               "probability_of_precipitation": null,
-              "sky_condition": "parcialmente nublado",
-              "temperature": null,
-              "weather_icon_code": "Parcialmente_nublado_dia_viento",
+              "sky_condition": "algo nublado",
+              "temperature": 24,
+              "weather_icon_code": "Algo_nublado_dia",
               "wind_direction": "noreste",
               "wind_intensity": "leves",
-              "wind_gusts": "30"
+              "wind_gusts": null
+            },
+            {
+              "period": "tarde",
+              "precipitation_description": null,
+              "probability_of_precipitation": null,
+              "sky_condition": "algo nublado",
+              "temperature": 29,
+              "weather_icon_code": "Algo_nublado_dia_viento",
+              "wind_direction": "este",
+              "wind_intensity": "moderados",
+              "wind_gusts": null
+            },
+            {
+              "period": "noche",
+              "precipitation_description": null,
+              "probability_of_precipitation": null,
+              "sky_condition": "parcialmente nublado",
+              "temperature": 20,
+              "weather_icon_code": "Parcialmente_nublado_noche",
+              "wind_direction": "este",
+              "wind_intensity": "moderados",
+              "wind_gusts": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "day_name": "domingo",
+          "temp_min": 19,
+          "temp_max": 27,
+          "temp_min_suburban": 18,
+          "temp_max_suburban": 26,
+          "custom_description": "Cielo cubierto con 10-40% de prob. de lluvias durante la mañana. Algo nublado por la tarde.",
+          "period_forecasts": [
+            {
+              "period": "mañana",
+              "precipitation_description": "lluvias",
+              "probability_of_precipitation": "10 a 40 %",
+              "sky_condition": null,
+              "temperature": null,
+              "weather_icon_code": "Lluvias_dia_viento",
+              "wind_direction": "noreste",
+              "wind_intensity": "moderados",
+              "wind_gusts": null
             },
             {
               "period": "tarde",
@@ -133,41 +133,41 @@
               "probability_of_precipitation": null,
               "sky_condition": "algo nublado",
               "temperature": null,
-              "weather_icon_code": "Algo_nublado_noche_viento",
+              "weather_icon_code": "Algo_nublado_noche",
               "wind_direction": "este",
               "wind_intensity": "leves",
-              "wind_gusts": "40"
+              "wind_gusts": null
             }
           ]
         },
         {
-          "date": "2026-12-13",
-          "day_name": "domingo",
-          "temp_min": 21,
-          "temp_max": 27,
-          "temp_min_suburban": 20,
-          "temp_max_suburban": 26,
-          "custom_description": "Cielo nublado con lluvia intermitente",
+          "date": "2026-12-14",
+          "day_name": "lunes",
+          "temp_min": 19,
+          "temp_max": 31,
+          "temp_min_suburban": 18,
+          "temp_max_suburban": 29,
+          "custom_description": "Cielo parcialmente nublado con 10-40% de prob. de lluvias y tormentas durante el día. Mejoras temporarias.",
           "period_forecasts": [
             {
               "period": "mañana",
-              "precipitation_description": "nublado con lluvia intermitente",
+              "precipitation_description": "lluvias y tormentas",
               "probability_of_precipitation": "10 a 40 %",
               "sky_condition": null,
               "temperature": null,
-              "weather_icon_code": "Nublado_lluvia_intermitente_dia_viento",
-              "wind_direction": "noreste",
+              "weather_icon_code": "Tormentas_dia",
+              "wind_direction": "sudeste",
               "wind_intensity": "leves",
-              "wind_gusts": "45"
+              "wind_gusts": null
             },
             {
               "period": "tarde",
-              "precipitation_description": "nublado con lluvia intermitente",
-              "probability_of_precipitation": null,
+              "precipitation_description": "lluvias y tormentas",
+              "probability_of_precipitation": "10 a 40 %",
               "sky_condition": null,
               "temperature": null,
-              "weather_icon_code": "Nublado_lluvia_intermitente_noche",
-              "wind_direction": "sudeste",
+              "weather_icon_code": "Tormentas_noche",
+              "wind_direction": "sudoeste",
               "wind_intensity": "leves",
               "wind_gusts": null
             }
