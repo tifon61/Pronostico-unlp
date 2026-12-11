@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:24:27.782402+00:00",
+  "generated_at": "2026-12-11T10:28:23.108087+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
@@ -147,7 +147,7 @@
           "temp_max": 31,
           "temp_min_suburban": 18,
           "temp_max_suburban": 29,
-          "custom_description": "Cielo parcialmente nublado con 10-40% de prob. de lluvias y tormentas durante el día. Mejoras temporarias.",
+          "custom_description": "Cielo cubierto con 10-40% de prob. de lluvias y tormentas durante el día. Mejoras temporarias.",
           "period_forecasts": [
             {
               "period": "mañana",
