@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T12:17:29.116886+00:00",
+  "generated_at": "2026-12-12T12:24:56.986262+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
       "forecast_date": "2026-12-12",
       "emission_time": "08:53:00",
       "publicado_por": "Lorenzo",
-      "es_correccion": true,
+      "es_correccion": false,
       "daily_forecasts": [
         {
           "date": "2026-12-12",
