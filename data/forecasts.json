@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:15:42.439791+00:00",
+  "generated_at": "2026-12-15T12:18:12.454336+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
@@ -354,7 +354,7 @@
       "forecast_date": "2026-12-15",
       "emission_time": "09:00:00",
       "publicado_por": "Lorenzo",
-      "es_correccion": false,
+      "es_correccion": true,
       "daily_forecasts": [
         {
           "date": "2026-12-15",
@@ -491,8 +491,8 @@
         {
           "date": "2026-12-18",
           "day_name": "viernes",
-          "temp_min": 20,
-          "temp_max": 15,
+          "temp_min": 15,
+          "temp_max": 20,
           "temp_min_suburban": null,
           "temp_max_suburban": null,
           "custom_description": "Cielo parcialmente nublado con 10-40% prob. de lluvias y tormentas durante la madrugada, mejorando a partir de la mañana.",
