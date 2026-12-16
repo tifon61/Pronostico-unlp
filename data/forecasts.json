@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:20:17.728893+00:00",
+  "generated_at": "2026-12-16T12:20:53.908132+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
@@ -529,8 +529,8 @@
     "Tandil": {
       "city": "Tandil",
       "forecast_date": "2026-12-16",
-      "emission_time": "07:50:00",
-      "publicado_por": "Juli",
+      "emission_time": "08:50:00",
+      "publicado_por": "Lisandro",
       "es_correccion": false,
       "daily_forecasts": [
         {
