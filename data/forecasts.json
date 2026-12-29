@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:53:49.369017+00:00",
+  "generated_at": "2026-12-29T10:57:57.541259+00:00",
   "cities": {
     "La Plata": {
       "city": "La Plata",
@@ -536,7 +536,7 @@
         {
           "date": "2026-12-29",
           "day_name": "martes",
-          "temp_min": 20,
+          "temp_min": 16,
           "temp_max": 30,
           "temp_min_suburban": null,
           "temp_max_suburban": null,
